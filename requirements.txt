@@ -1,0 +1,12 @@
+fastapi==0.170.3
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.10
+pydantic==2.13.5
+python-dotenv==1.2.4
+langchain-core==1.9.8
+langchain-groq==1.2.1
+psycopg[binary]==3.3.11
+
+# Testing
+pytest==9.1.1
+httpx==0.29.0

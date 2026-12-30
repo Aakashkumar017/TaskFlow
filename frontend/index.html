@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h1 class="logo">TaskFlow</h1>
+    <p class="sidebar-label">Boards</p>
+    <nav id="board-nav" class="board-nav"></nav>
+    <button id="new-board" class="button sidebar-button">+ New board</button>
+  </aside>
+
+  <main class="main">
+    <div id="message" class="message" role="alert" hidden></div>
+    <div id="loading" class="loading" hidden>Loading…</div>
+
+    <section id="empty" class="empty" hidden>
+      <h2>No boards yet</h2>
+      <p>Create a board to start planning your work.</p>
+    </section>
+
+    <section id="board" hidden>
+      <header class="topbar">
+        <div>
+          <h2 id="board-name"></h2>
+          <p id="board-description" class="muted"></p>
+        </div>
+        <div class="actions">
+          <button id="edit-board" class="button">Edit</button>
+          <button id="delete-board" class="button danger">Delete</button>
+          <button id="new-list" class="button">+ Add list</button>
+          <button id="summarise" class="button primary">AI summary</button>
+        </div>
+      </header>
+
+      <div class="progress">
+        <progress id="progress-bar" max="100" value="0"></progress>
+        <span id="progress-text" class="muted"></span>
+      </div>
+
+      <section id="summary" class="summary" hidden></section>
+      <div id="lists" class="lists"></div>
+    </section>
+  </main>
+
+  <dialog id="dialog">
+    <form id="dialog-form">
+      <h3 id="dialog-title"></h3>
+      <div id="dialog-fields"></div>
+      <div class="actions end">
+        <button type="button" id="dialog-cancel" class="button">Cancel</button>
+        <button type="submit" class="button primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
